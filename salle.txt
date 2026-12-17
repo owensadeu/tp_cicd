@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Salle B
+=======
+Salle C
+>>>>>>> atelier/salle-c
